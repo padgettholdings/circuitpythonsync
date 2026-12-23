@@ -96,3 +96,5 @@
 
 ## v2.2.4 - 2026-12-23
     * Full release of extension to support VSCodium, no code changes, version update only.
+    * Had to correct tag when pushing to prod, no other changes..
+
