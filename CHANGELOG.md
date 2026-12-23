@@ -93,3 +93,6 @@
 
 ## p2.2.3 - 2026-08-24
     * PREVIEW release of the extension in the VSCodium Oprn License version of VSCode. (https://github.com/VSCodium/vscodium).  Handles differences in the python language services settings.
+
+## v2.2.4 - 2026-12-23
+    * Full release of extension to support VSCodium, no code changes, version update only.
